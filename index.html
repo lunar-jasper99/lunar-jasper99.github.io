@@ -1,0 +1,1348 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国精一二产区_高清视频品牌官网_国精一二产区官方社区平台</title>
+<meta name="description" content="国精一二产区官方网站，企业级高清视频品牌门户，汇聚原创精品视频与创作者社区，呈现国精一二产区的真实故事与内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23141c26'/%3E%3Cpath d='M28 32h10l8 20 8-20h10l-13 34h-10z' fill='%23c8f04a'/%3E%3Ccircle cx='72' cy='40' r='7' fill='%23ff6b4a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#141c26;
+  --ink-2:#1d2936;
+  --ink-3:#28374a;
+  --paper:#0e141b;
+  --paper-2:#121b24;
+  --line:rgba(200,240,74,.16);
+  --line-soft:rgba(255,255,255,.09);
+  --neon:#c8f04a;
+  --neon-soft:rgba(200,240,74,.12);
+  --hot:#ff6b4a;
+  --text:#e8edf2;
+  --muted:#93a3b4;
+  --radius:16px;
+  --head-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  font-family:var(--font);
+  background:var(--paper);
+  color:var(--text);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+
+/* ============ 吸顶公告 + 页头 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:90}
+.notice-bar{
+  background:linear-gradient(90deg,var(--neon) 0%,#9ad63a 55%,#5fbf8a 100%);
+  color:#0d1410;
+  font-size:.82rem;
+  font-weight:600;
+  letter-spacing:.02em;
+}
+.notice-inner{
+  max-width:1240px;margin:0 auto;
+  padding:8px 22px;
+  display:flex;align-items:center;gap:12px;
+  flex-wrap:wrap;
+}
+.notice-inner .tag{
+  background:#0d1410;color:var(--neon);
+  border-radius:4px;padding:1px 8px;font-size:.72rem;letter-spacing:.08em;
+}
+.notice-inner a{text-decoration:underline;text-underline-offset:3px}
+.notice-inner .spacer{flex:1}
+.site-head{
+  background:rgba(14,20,27,.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line-soft);
+}
+.head-inner{
+  max-width:1240px;margin:0 auto;padding:14px 22px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand-mark{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand-mark .logo{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(135deg,#c8f04a,#3fae8a 70%,#2a7f96);
+  display:grid;place-items:center;
+  font-weight:800;color:#0e141b;font-size:1.05rem;letter-spacing:-.04em;
+}
+.brand-mark b{font-size:1.08rem;letter-spacing:.02em;line-height:1.2;display:block}
+.brand-mark small{font-size:.68rem;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:8px}
+.main-nav a{
+  padding:8px 13px;border-radius:999px;font-size:.88rem;color:var(--muted);
+  transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--text);background:var(--neon-soft)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{
+  display:flex;align-items:center;gap:7px;
+  background:var(--ink-2);border:1px solid var(--line-soft);
+  border-radius:999px;padding:7px 8px 7px 14px;transition:.22s;
+}
+.search-box:focus-within{border-color:var(--neon);box-shadow:0 0 0 3px rgba(200,240,74,.14)}
+.search-box input{
+  background:none;border:none;color:var(--text);font-size:.85rem;width:150px;font-family:inherit;
+}
+.search-box input::placeholder{color:#6c7c8c}
+.search-box button{
+  background:var(--neon);color:#0e141b;border-radius:999px;
+  padding:4px 12px;font-size:.78rem;font-weight:700;transition:.2s;
+}
+.search-box button:hover{filter:brightness(1.08)}
+.search-feedback{
+  font-size:.74rem;color:var(--neon);position:absolute;margin-top:46px;
+  max-width:300px;display:none;
+}
+.btn-ghost{
+  border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+  font-size:.84rem;color:var(--neon);transition:.22s;white-space:nowrap;
+}
+.btn-ghost:hover{background:var(--neon);color:#0e141b}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:10px;
+  border:1px solid var(--line-soft);color:var(--text);
+  font-size:1.1rem;place-items:center;
+}
+@media(max-width:960px){
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--ink);border-bottom:1px solid var(--line-soft);
+    padding:14px 22px 20px;flex-direction:column;gap:2px;
+    max-height:60vh;overflow:auto;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:11px 14px;border-radius:10px;font-size:.94rem}
+  .nav-toggle{display:grid}
+  .head-tools .search-box input{width:110px}
+  .head-tools .btn-ghost{display:none}
+  .search-feedback{position:static;margin-top:6px;max-width:none}
+}
+
+/* ============ 通用 ============ */
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.section{padding:74px 0}
+.section + .section{border-top:1px solid var(--line-soft)}
+.eyebrow{
+  font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--neon);font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--neon)}
+h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.28;letter-spacing:-.015em;margin-bottom:14px}
+h3{font-size:1.1rem;line-height:1.4;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:66ch;font-size:.98rem}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head .lead{margin-top:4px}
+.grid{display:grid;gap:20px}
+.g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g-3,.g-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.g-2,.g-3,.g-4{grid-template-columns:minmax(0,1fr)}}
+.card{
+  background:var(--paper-2);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+  transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--line);box-shadow:0 16px 40px -22px rgba(0,0,0,.8)}
+.thumb{aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--ink-3)}
+.thumb svg{width:100%;height:100%}
+.thumb .play{
+  position:absolute;inset:0;margin:auto;width:46px;height:46px;border-radius:50%;
+  background:rgba(14,20,27,.6);border:1px solid rgba(255,255,255,.36);
+  display:grid;place-items:center;backdrop-filter:blur(4px);
+}
+.thumb .play::after{content:"";width:0;height:0;border-left:13px solid var(--neon);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.tag-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.chip{
+  font-size:.7rem;letter-spacing:.04em;padding:2px 9px;border-radius:999px;
+  background:var(--neon-soft);color:var(--neon);border:1px solid var(--line);white-space:nowrap;
+}
+.chip.hot{background:rgba(255,107,74,.14);color:#ff9478;border-color:rgba(255,107,74,.3)}
+.meta{font-size:.76rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.meta b{color:var(--text);font-weight:600}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;
+  border-radius:999px;padding:12px 24px;font-size:.9rem;font-weight:600;transition:.22s;
+}
+.btn-primary{background:var(--neon);color:#0e141b}
+.btn-primary:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn-outline{border:1px solid var(--line);color:var(--text)}
+.btn-outline:hover{border-color:var(--neon);color:var(--neon)}
+.btn-mini{
+  font-size:.74rem;padding:5px 12px;border-radius:999px;
+  border:1px solid var(--line-soft);color:var(--muted);transition:.2s;
+}
+.btn-mini:hover{border-color:var(--neon);color:var(--neon)}
+.btn-mini.on{background:rgba(255,107,74,.16);color:#ff9478;border-color:rgba(255,107,74,.4)}
+.btn-mini.saved{background:var(--neon-soft);color:var(--neon);border-color:var(--line)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+
+/* ============ HERO ============ */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-soft)}
+.hero::before{
+  content:"";position:absolute;width:760px;height:760px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,240,74,.1),transparent 62%);
+  top:-320px;right:-220px;pointer-events:none;
+}
+.hero-inner{
+  max-width:1240px;margin:0 auto;padding:60px 22px 70px;
+  display:grid;grid-template-columns:6fr 4fr;gap:52px;align-items:center;
+}
+@media(max-width:900px){.hero-inner{grid-template-columns:minmax(0,1fr);gap:34px;padding:44px 22px 52px}}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:9px;
+  border:1px solid var(--line);border-radius:999px;
+  padding:5px 14px;font-size:.74rem;letter-spacing:.14em;
+  color:var(--neon);margin-bottom:22px;background:var(--neon-soft);
+}
+.hero-badge i{width:6px;height:6px;border-radius:50%;background:var(--neon);display:block;box-shadow:0 0 10px var(--neon)}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.14;letter-spacing:-.035em;margin-bottom:18px;font-weight:800}
+h1 .accent{color:var(--neon)}
+.hero-sub{color:var(--muted);font-size:1.02rem;max-width:52ch;margin-bottom:26px}
+.hero-desc{
+  border-left:2px solid var(--neon);padding:4px 0 4px 16px;
+  color:#b9c6d3;font-size:.9rem;max-width:56ch;margin-bottom:30px;
+}
+.hero-cta{display:flex;gap:13px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px;max-width:520px}
+.stat{
+  background:var(--paper-2);border:1px solid var(--line-soft);border-radius:13px;
+  padding:14px 16px;
+}
+.stat b{display:block;font-size:1.35rem;letter-spacing:-.02em;color:var(--neon);line-height:1.2}
+.stat span{font-size:.72rem;color:var(--muted);letter-spacing:.03em}
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 40px 90px -46px rgba(0,0,0,.95);
+  aspect-ratio:4/3;
+}
+.hero-frame svg{width:100%;height:100%}
+.hero-float{
+  position:absolute;left:-18px;bottom:26px;
+  background:rgba(20,28,38,.94);border:1px solid var(--line);
+  border-radius:13px;padding:11px 16px;backdrop-filter:blur(8px);
+  font-size:.76rem;color:var(--muted);max-width:250px;
+}
+.hero-float b{color:var(--neon);display:block;font-size:.84rem;margin-bottom:2px}
+@media(max-width:900px){.hero-float{left:10px;bottom:10px}}
+
+/* ============ 视频列表 ============ */
+.video-feature{
+  display:grid;grid-template-columns:1.15fr 1fr;gap:26px;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:20px;
+  padding:20px;
+}
+@media(max-width:820px){.video-feature{grid-template-columns:minmax(0,1fr)}}
+.vf-body{display:flex;flex-direction:column;justify-content:center;padding:6px 6px 6px 0}
+.vf-body h3{font-size:1.4rem;margin-bottom:10px}
+.vf-body p{color:var(--muted);font-size:.9rem}
+.video-list{display:flex;flex-direction:column;gap:0;margin-top:26px}
+.vrow{
+  display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:start;
+  padding:18px 6px;border-top:1px solid var(--line-soft);
+}
+.vrow:hover{background:rgba(255,255,255,.02)}
+.vrow .idx{font-size:.82rem;color:#5f7082;font-weight:700;letter-spacing:.06em;padding-top:3px}
+.vrow h3{font-size:1rem;margin-bottom:4px}
+.vrow p{font-size:.82rem;color:var(--muted);max-width:76ch}
+.vrow .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-size:.72rem;color:var(--muted);white-space:nowrap}
+
+/* ============ 榜单 ============ */
+.rank-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.rank-tab{
+  border:1px solid var(--line-soft);border-radius:999px;padding:7px 16px;
+  font-size:.82rem;color:var(--muted);transition:.2s;
+}
+.rank-tab.active{background:var(--neon);color:#0e141b;border-color:var(--neon);font-weight:700}
+.rank-panel{display:none}
+.rank-panel.active{display:block}
+.rank-list{list-style:none;display:flex;flex-direction:column}
+.rank-item{
+  display:grid;grid-template-columns:38px 1fr auto;gap:16px;
+  padding:15px 4px;border-bottom:1px solid var(--line-soft);align-items:center;
+}
+.rank-item .num{font-size:1.05rem;font-weight:800;color:#54667a;letter-spacing:-.02em}
+.rank-item:nth-child(1) .num,.rank-item:nth-child(2) .num,.rank-item:nth-child(3) .num{color:var(--neon)}
+.rank-item h3{font-size:.95rem;font-weight:600}
+.rank-item p{font-size:.76rem;color:var(--muted)}
+.rank-item .val{font-size:.8rem;color:var(--neon);font-variant-numeric:tabular-nums}
+
+/* ============ 作者 ============ */
+.author-card{padding:24px;display:flex;flex-direction:column;gap:13px}
+.avatar{
+  width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;font-size:1.15rem;letter-spacing:-.02em;color:#0e141b;position:relative;flex-shrink:0;
+}
+.avatar::after{
+  content:"";position:absolute;inset:-3px;border-radius:50%;
+  border:1px solid var(--line);opacity:.7;
+}
+.author-head{display:flex;align-items:center;gap:14px}
+.author-head b{display:block;font-size:1rem}
+.author-head span{font-size:.74rem;color:var(--muted)}
+.author-card p{font-size:.85rem;color:var(--muted)}
+.author-stats{display:flex;gap:20px;font-size:.76rem;color:var(--muted);border-top:1px solid var(--line-soft);padding-top:12px;margin-top:auto}
+.author-stats b{color:var(--text);font-weight:700}
+
+/* ============ 评论区 ============ */
+.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.quote-grid{grid-template-columns:minmax(0,1fr)}}
+.quote-card{
+  background:var(--paper-2);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;gap:12px;position:relative;
+}
+.quote-card::before{
+  content:"“";position:absolute;top:2px;right:18px;font-size:3.2rem;
+  color:var(--neon);opacity:.22;line-height:1;font-family:Georgia,serif;
+}
+.quote-card blockquote{font-size:.92rem;color:#cbd6e1;line-height:1.7}
+.q-user{display:flex;align-items:center;gap:10px;margin-top:auto}
+.q-user .avatar{width:34px;height:34px;font-size:.8rem}
+.q-user b{font-size:.84rem;display:block}
+.q-user span{font-size:.7rem;color:var(--muted)}
+.stars{color:var(--neon);font-size:.78rem;letter-spacing:2px}
+
+/* ============ 解析文章 ============ */
+.article{max-width:78ch}
+.article h3{margin:26px 0 10px;color:var(--neon);font-size:1.02rem;letter-spacing:.01em}
+.article p{font-size:.92rem;color:#b9c6d3;margin-bottom:12px}
+.article .pull{
+  border-left:2px solid var(--neon);padding:10px 0 10px 18px;margin:22px 0;
+  font-size:.94rem;color:#dbe4ec;
+}
+
+/* ============ 专题 / 故事 ============ */
+.topic{padding:24px;display:flex;flex-direction:column;gap:12px}
+.topic .status{
+  align-self:flex-start;font-size:.68rem;letter-spacing:.08em;padding:2px 9px;border-radius:999px;
+  background:rgba(95,191,138,.14);color:#7bdfae;border:1px solid rgba(95,191,138,.3);
+}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:4px}
+.topic li{font-size:.82rem;color:var(--muted);padding-left:15px;position:relative}
+.topic li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--neon)}
+
+/* ============ 动态 & 合作 ============ */
+.news-item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line-soft)}
+.news-item time{font-size:.74rem;color:var(--neon);white-space:nowrap;padding-top:3px;font-variant-numeric:tabular-nums}
+.news-item div b{display:block;font-size:.92rem;margin-bottom:3px}
+.news-item div p{font-size:.8rem;color:var(--muted)}
+.partner-wall{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.partner{
+  border:1px dashed var(--line-soft);border-radius:10px;padding:10px 18px;
+  font-size:.82rem;color:var(--muted);letter-spacing:.04em;
+  transition:.2s;
+}
+.partner:hover{border-color:var(--neon);color:var(--neon);border-style:solid}
+
+/* ============ FAQ ============ */
+.faq-list{display:flex;flex-direction:column;gap:10px;max-width:900px}
+details{
+  background:var(--paper-2);border:1px solid var(--line-soft);border-radius:12px;
+  padding:0 20px;transition:.24s;
+}
+details[open]{border-color:var(--line);background:var(--ink-2)}
+summary{
+  cursor:pointer;padding:16px 0;font-size:.94rem;font-weight:600;
+  list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-size:1.2rem;font-weight:400;transition:.2s;flex-shrink:0}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:.85rem;color:var(--muted);padding-bottom:18px;max-width:74ch}
+
+/* ============ 投稿 & 联系 ============ */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink-2),#16222e 60%,#1a2b30);
+  border:1px solid var(--line);border-radius:22px;padding:40px;
+  display:flex;justify-content:space-between;gap:28px;align-items:center;flex-wrap:wrap;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,240,74,.16),transparent 66%);
+  right:-90px;top:-120px;pointer-events:none;
+}
+.cta-band h2{margin-bottom:8px}
+.cta-band p{color:var(--muted);font-size:.9rem;max-width:56ch}
+.cta-band .btns{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+
+/* ============ 页脚 ============ */
+.site-foot{border-top:1px solid var(--line-soft);background:#0a1016;padding:56px 0 30px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:34px}
+@media(max-width:860px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.foot-grid{grid-template-columns:minmax(0,1fr)}}
+.foot-grid h4{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neon);margin-bottom:14px}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.foot-grid a,.foot-grid li{font-size:.82rem;color:var(--muted)}
+.foot-grid a:hover{color:var(--neon)}
+.foot-brand p{font-size:.82rem;color:var(--muted);max-width:38ch;margin-top:12px}
+.foot-bottom{
+  max-width:1240px;margin:38px auto 0;padding:20px 22px 0;border-top:1px solid var(--line-soft);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:.74rem;color:#64758a;
+}
+
+/* ============ 浮动控件 & Toast & 弹窗 ============ */
+.to-top{
+  position:fixed;right:22px;bottom:22px;z-index:80;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--neon);color:#0e141b;display:grid;place-items:center;
+  font-size:1.1rem;font-weight:800;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.26s;
+  box-shadow:0 12px 30px -12px rgba(200,240,74,.7);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast-zone{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);z-index:120;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
+.toast{
+  background:var(--neon);color:#0e141b;font-size:.82rem;font-weight:700;
+  padding:9px 20px;border-radius:999px;box-shadow:0 14px 34px -14px rgba(0,0,0,.8);
+  animation:toastIn .3s ease;
+}
+@keyframes toastIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(5,9,13,.76);backdrop-filter:blur(5px);
+  z-index:130;display:none;align-items:center;justify-content:center;padding:22px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--ink-2);border:1px solid var(--line);border-radius:18px;
+  max-width:520px;width:100%;padding:30px;position:relative;max-height:86vh;overflow:auto;
+  box-shadow:0 40px 90px -40px #000;
+}
+.modal h3{font-size:1.15rem;margin-bottom:10px;color:var(--neon)}
+.modal p{font-size:.86rem;color:var(--muted);margin-bottom:14px}
+.modal .close{
+  position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;
+  border:1px solid var(--line-soft);display:grid;place-items:center;color:var(--muted);
+}
+.modal .close:hover{border-color:var(--neon);color:var(--neon)}
+.modal .field{margin-bottom:12px}
+.modal label{display:block;font-size:.76rem;color:var(--muted);margin-bottom:5px;letter-spacing:.05em}
+.modal input,.modal textarea{
+  width:100%;background:var(--paper-2);border:1px solid var(--line-soft);border-radius:10px;
+  padding:10px 13px;color:var(--text);font-family:inherit;font-size:.86rem;resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--neon)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 16px}
+.share-row button{
+  border:1px solid var(--line-soft);border-radius:999px;padding:7px 16px;font-size:.8rem;
+  color:var(--muted);transition:.2s;
+}
+.share-row button:hover{border-color:var(--neon);color:var(--neon)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ================= S1 吸顶公告 + 页头 ================= -->
+<div class="sticky-wrap">
+  <div class="notice-bar" id="noticeBar" role="region" aria-label="站点更新公告">
+    <div class="notice-inner">
+      <span class="tag">官方发布</span>
+      <span>「国精一二产区 · 高清四季」第二季首批 12 支 4K 短片已上线，同步开放创作者投稿与专题投票。</span>
+      <span class="spacer"></span>
+      <a href="#special">查看专题 ›</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand-mark" href="#top" aria-label="国精一二产区官网首页">
+        <span class="logo" aria-hidden="true">国</span>
+        <span>
+          <b>国精一二产区</b>
+          <small>Brand Video Portal</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#about">品牌简介</a>
+        <a href="#videos">高清视频</a>
+        <a href="#special">专题企划</a>
+        <a href="#rank">数据榜单</a>
+        <a href="#authors">创作者</a>
+        <a href="#voices">用户口碑</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="head-tools">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false">
+          <input type="search" id="searchInput" placeholder="搜索视频 / 创作者 / 专题" aria-label="站内搜索">
+          <button type="submit" id="searchBtn">搜索</button>
+        </form>
+        <button class="btn-ghost" type="button" data-open="submitModal">我要投稿</button>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+      </div>
+    </div>
+    <div class="wrap"><p class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></p></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ================= S2 / M1 首屏 ================= -->
+  <section class="hero" id="about" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge"><i></i>官方网站 · 企业级视频品牌门户</span>
+        <h1 id="heroTitle">国精一二产区<span class="accent">高清观看</span>官方首页</h1>
+        <p class="hero-sub">以原创影像记录产地日常、工艺传承与真实人物。作为深耕垂直领域的视频品牌，我们为创作者与企业搭建高品质内容生态。</p>
+        <p class="hero-desc">国精一二产区官方网站，聚合高清正版短片、深度访谈与专题企划，用专业影像语言呈现每一个值得被看见的细节，持续陪伴用户成长。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#videos">开始观看</a>
+          <a class="btn btn-outline" href="#special">浏览专题企划</a>
+          <button class="btn btn-outline" type="button" data-open="submitModal">投稿入口</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1860">0</b><span>高清正版短片</span></div>
+          <div class="stat"><b data-count="248">0</b><span>签约创作者</span></div>
+          <div class="stat"><b data-count="96">0</b><span>用户口碑好评率 %</span></div>
+        </div>
+        <p style="max-width:62ch;margin-top:26px;font-size:.88rem;color:#a8b7c6">
+          国精一二产区官网定位为品牌视频门户与内容社区：以真实为底色，以匠心为方法，围绕产地故事、行业观察与创作者成长持续运营，形成值得信赖的精品内容影响力。我们坚持用户至上，鼓励多元与包容的表达，让每一支影像都拥有清晰的信息、稳定的画质与可被检索的结构。
+        </p>
+      </div>
+      <div class="hero-visual">
+        <figure class="hero-frame">
+          <svg viewBox="0 0 640 480" role="img" aria-label="国精一二产区高清品牌主视觉：层叠产地地形与光带构成影像屏幕">
+            <defs>
+              <linearGradient id="heroSky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#182634"/>
+                <stop offset="55%" stop-color="#1f3640"/>
+                <stop offset="100%" stop-color="#0f1a22"/>
+              </linearGradient>
+              <linearGradient id="heroBand" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#c8f04a" stop-opacity="0"/>
+                <stop offset="45%" stop-color="#c8f04a" stop-opacity=".85"/>
+                <stop offset="100%" stop-color="#5fbf8a" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="heroGlass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="480" fill="url(#heroSky)"/>
+            <circle cx="470" cy="118" r="66" fill="#c8f04a" opacity=".14"/>
+            <circle cx="470" cy="118" r="40" fill="#c8f04a" opacity=".22"/>
+            <path d="M0 322 Q120 236 250 296 T640 268 V480 H0 Z" fill="#152430"/>
+            <path d="M0 366 Q150 292 300 348 T640 326 V480 H0 Z" fill="#1b3140"/>
+            <path d="M0 412 Q130 356 280 402 T640 380 V480 H0 Z" fill="#0e1a22"/>
+            <g stroke="#5fbf8a" stroke-opacity=".5" stroke-width="1.4" fill="none">
+              <path d="M64 308 Q150 258 236 300"/>
+              <path d="M120 348 Q210 302 300 340"/>
+              <path d="M330 386 Q420 344 520 376"/>
+            </g>
+            <rect x="88" y="118" width="290" height="168" rx="12" fill="url(#heroGlass)" stroke="#ffffff" stroke-opacity=".22"/>
+            <rect x="112" y="144" width="150" height="9" rx="4.5" fill="#c8f04a" opacity=".75"/>
+            <rect x="112" y="164" width="218" height="6" rx="3" fill="#ffffff" opacity=".28"/>
+            <rect x="112" y="180" width="180" height="6" rx="3" fill="#ffffff" opacity=".18"/>
+            <circle cx="336" cy="258" r="18" fill="#c8f04a" opacity=".92"/>
+            <path d="M331 250 L348 258 L331 266 Z" fill="#0e141b"/>
+            <rect x="0" y="230" width="640" height="3" fill="url(#heroBand)"/>
+            <g fill="#c8f04a" opacity=".55">
+              <circle cx="120" cy="418" r="3.4"/>
+              <circle cx="300" cy="440" r="2.4"/>
+              <circle cx="520" cy="424" r="3"/>
+              <circle cx="596" cy="450" r="2"/>
+            </g>
+          </svg>
+        </figure>
+        <div class="hero-float"><b>本周新增 · 高清正版</b>产地四季纪录片第 2 集《雾中十二小时》已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S3 / M2 焦点 + 视频流 ================= -->
+  <section class="section" id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">高清视频 · 焦点推荐</p>
+          <h2 id="videosTitle">国精一二产区焦点内容与热门视频流</h2>
+          <p class="lead">本板块围绕国精一二产区的高清观看体验组织内容，包含焦点视频、深度测评与文字摘要列表；重点条目配原创封面，其余以标签、数据与摘要呈现。</p>
+        </div>
+        <a class="btn btn-outline" href="#rank">查看完整榜单</a>
+      </div>
+
+      <div class="video-feature">
+        <figure class="thumb" style="border-radius:14px">
+          <svg viewBox="0 0 640 360" role="img" aria-label="焦点视频封面：清晨产区的雾与工作台">
+            <defs>
+              <linearGradient id="vfA" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#22323f"/>
+                <stop offset="100%" stop-color="#0d161d"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#vfA)"/>
+            <circle cx="512" cy="86" r="52" fill="#ffb86b" opacity=".2"/>
+            <path d="M0 246 Q140 186 268 232 T640 214 V360 H0 Z" fill="#17262f"/>
+            <path d="M0 290 Q160 244 320 282 T640 266 V360 H0 Z" fill="#101c24"/>
+            <rect x="86" y="176" width="180" height="94" rx="8" fill="#1f3140" stroke="#c8f04a" stroke-opacity=".3"/>
+            <rect x="102" y="192" width="92" height="7" rx="3.5" fill="#c8f04a" opacity=".7"/>
+            <rect x="102" y="208" width="140" height="5" rx="2.5" fill="#ffffff" opacity=".22"/>
+            <rect x="102" y="222" width="112" height="5" rx="2.5" fill="#ffffff" opacity=".16"/>
+            <g stroke="#ffffff" stroke-opacity=".2">
+              <path d="M330 118 h150"/>
+              <path d="M330 140 h110"/>
+            </g>
+            <circle cx="470" cy="254" r="26" fill="#c8f04a" opacity=".9"/>
+            <path d="M462 244 L484 254 L462 264 Z" fill="#0e141b"/>
+          </svg>
+          <span class="play" aria-hidden="true"></span>
+        </figure>
+        <div class="vf-body">
+          <div class="tag-row">
+            <span class="chip">焦点推荐</span>
+            <span class="chip hot">高清 4K</span>
+            <span class="chip">产地记录</span>
+          </div>
+          <h3 style="margin-top:14px">《雾中十二小时》：国精一二产区清晨第一缕光</h3>
+          <p>摄制组在国精一二产区连续驻守十二小时，记录从雾气弥漫到光线穿透的全过程。影片以长镜头呈现产地肌理，配合工艺人的手部特写，还原真实生产节奏与温度，是本站近期最具口碑的高清正版作品之一。</p>
+          <div class="meta">
+            <span>作者 <b>林野</b></span>
+            <span>播放 <b>86.4万</b></span>
+            <span>点赞 <b>3.2万</b></span>
+            <span>收藏 <b>1.1万</b></span>
+          </div>
+          <div class="actions">
+            <button class="btn-mini like-btn" type="button" data-count="32000">♡ 点赞</button>
+            <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+            <button class="btn-mini" type="button" data-open="commentModal">评论</button>
+            <button class="btn-mini copy-btn" type="button">复制链接</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-list">
+        <article class="vrow">
+          <span class="idx">01</span>
+          <div>
+            <h3>精产一二三区的工序拆解：从原料到成品的 9 个关键节点</h3>
+            <p>教程干货向，逐帧拆解工序要点，附对照表与常见误区提醒，适合收藏回看。</p>
+            <div class="tag-row"><span class="chip">教程干货</span><span class="chip">深度测评</span></div>
+            <div class="meta"><span>作者 <b>陈砚</b></span><span>播放 <b>58.2万</b></span><span>点赞 <b>2.4万</b></span><span>收藏 <b>1.6万</b></span></div>
+            <div class="actions">
+              <button class="btn-mini like-btn" type="button" data-count="24000">♡ 点赞</button>
+              <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+              <button class="btn-mini" type="button" data-open="commentModal">评论</button>
+            </div>
+          </div>
+          <div class="side"><span>18:42</span><span>高清</span></div>
+        </article>
+
+        <article class="vrow">
+          <span class="idx">02</span>
+          <div>
+            <h3>在产地住满三十天：一位剪辑师的日常记录</h3>
+            <p>日常记录与创作幕后结合，镜头稳定，节奏舒缓，展现国精一二产区真实生活质感。</p>
+            <div class="tag-row"><span class="chip">日常记录</span><span class="chip">创作幕后</span></div>
+            <div class="meta"><span>作者 <b>周叙</b></span><span>播放 <b>41.7万</b></span><span>点赞 <b>1.9万</b></span><span>收藏 <b>8200</b></span></div>
+            <div class="actions">
+              <button class="btn-mini like-btn" type="button" data-count="19000">♡ 点赞</button>
+              <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+          <div class="side"><span>26:05</span><span>高清</span></div>
+        </article>
+
+        <article class="vrow">
+          <span class="idx">03</span>
+          <div>
+            <h3>访谈｜工艺人老许：四十年只做一件事的耐心</h3>
+            <p>人物访谈，含三段原声摘录与工作台实拍，呈现匠心与持续的行业观察。</p>
+            <div class="tag-row"><span class="chip">人物访谈</span><span class="chip">品牌故事</span></div>
+            <div class="meta"><span>作者 <b>沈知白</b></span><span>播放 <b>37.5万</b></span><span>点赞 <b>1.5万</b></span><span>收藏 <b>9600</b></span></div>
+            <div class="actions">
+              <button class="btn-mini like-btn" type="button" data-count="15000">♡ 点赞</button>
+              <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+          <div class="side"><span>22:18</span><span>高清</span></div>
+        </article>
+
+        <article class="vrow">
+          <span class="idx">04</span>
+          <div>
+            <h3>精产一二三区实用技巧：手机也能拍出产地光影质感</h3>
+            <p>从取景、白平衡到后期调色，三步即可上手的拍摄攻略，适合新手创作者。</p>
+            <div class="tag-row"><span class="chip">实用技巧</span><span class="chip">影像教程</span></div>
+            <div class="meta"><span>作者 <b>苏禾</b></span><span>播放 <b>33.9万</b></span><span>点赞 <b>1.2万</b></span><span>收藏 <b>7300</b></span></div>
+            <div class="actions">
+              <button class="btn-mini like-btn" type="button" data-count="12000">♡ 点赞</button>
+              <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+              <button class="btn-mini share-btn" type="button">分享</button>
+            </div>
+          </div>
+          <div class="side"><span>14:36</span><span>高清</span></div>
+        </article>
+
+        <article class="vrow">
+          <span class="idx">05</span>
+          <div>
+            <h3>国精一二产区夜间采样 4K：低照度下的真实色彩</h3>
+            <p>技术测评向，对比三种设备在夜间的噪点与宽容度表现，结论清晰可复用。</p>
+            <div class="tag-row"><span class="chip">深度测评</span><span class="chip">科技前沿</span></div>
+            <div class="meta"><span>作者 <b>陈砚</b></span><span>播放 <b>29.1万</b></span><span>点赞 <b>1.1万</b></span><span>收藏 <b>6800</b></span></div>
+            <div class="actions">
+              <button class="btn-mini like-btn" type="button" data-count="11000">♡ 点赞</button>
+              <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+          <div class="side"><span>16:50</span><span>高清</span></div>
+        </article>
+
+        <article class="vrow">
+          <span class="idx">06</span>
+          <div>
+            <h3>策展人视角：把产地故事讲给更多用户听</h3>
+            <p>行业观察与品牌叙事结合，讨论内容策划如何保持真实与品质。</p>
+            <div class="tag-row"><span class="chip">行业观察</span><span class="chip">品牌叙事</span></div>
+            <div class="meta"><span>作者 <b>林野</b></span><span>播放 <b>24.6万</b></span><span>点赞 <b>9800</b></span><span>收藏 <b>5400</b></span></div>
+            <div class="actions">
+              <button class="btn-mini like-btn" type="button" data-count="9800">♡ 点赞</button>
+              <button class="btn-mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+          <div class="side"><span>20:12</span><span>高清</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 关键词解析 / 品牌故事 ================= -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">品牌故事 · 深度解析</p>
+          <h2 id="storyTitle">国精一二产区：从品牌故事到高清内容生态</h2>
+          <p class="lead">这一板块是对官方品牌理念与关键词的完整解析，也是本页信息密度最高的长文区域，帮助你理解国精一二产区为何值得持续关注。</p>
+        </div>
+      </div>
+      <div class="article">
+        <h3>一、为什么是国精一二产区：品牌定位与内容初心</h3>
+        <p>国精一二产区并不是一个简单的视频合集名称，而是一个面向真实生产现场的品牌影像计划。它以产地为坐标，把分散的工序、人物、季节与声音重新组织起来，形成可以被持续观看与检索的内容资产。作为官方网站，我们把“高清观看”定义为两层含义：一层是画质层面的稳定与专业，另一层是信息层面的清晰可读——用户打开任何一支视频，都能在简介、标签与时间轴里找到它所属的专题、拍摄背景与创作者信息，而不是被模糊的标题带进无效浏览。</p>
+        <p>在内容策略上，国精一二产区坚持原创与正版优先。所有上架短片均经过素材来源核验与画质抽检，4K 与高帧率内容会单独标注，方便专业观众选择。我们相信，一个垂直领域的视频品牌要建立口碑，靠的不是单条爆款的偶然性，而是持续运营带来的稳定预期：每周固定更新焦点内容，每月更新数据榜单，每季度推出主题专题，让用户形成“来这里一定有新东西看”的信任感。这也是“用户首选”最朴素的实现路径。</p>
+
+        <h3>二、精产一二三区的影像方法论：三线并行的内容结构</h3>
+        <p>在具体编排上，我们采用三线并行的结构。第一条线是记录线，以长镜头、环境声与节气变化为主，呈现产地的真实质感，例如《雾中十二小时》这类驻场拍摄作品；第二条线是解释线，以教程、测评与工序拆解为主，把专业内容拆成可复用的步骤与对照表，让新观众也能快速理解；第三条线是人物线，以访谈与创作者故事为主，把产业背后的个体经验呈现出来，形成情感连接。三线并行，既保证了内容的多元，也让品牌叙事不会停留在空泛口号。</p>
+        <p>很多用户关心“国精一二产区高清观看”的稳定性。技术上，我们对上传素材执行统一转码规范，主播放清晰度与码率会根据网络自适应，同时保留原始画质入口；在页面上，所有视频条目都提供时长、清晰度标识与数据摘要，用户不必点开就能判断是否符合预期。对于创作者，我们提供脚本灵感、标题建议与剪辑思路等辅助内容，降低创作门槛，这也是内容生态能够持续生长的重要原因。</p>
+
+        <h3>三、创作者社区与品质口碑：从一次观看到长期陪伴</h3>
+        <p>国精一二产区的创作者社区并不追求规模上的无限扩张，而是强调匹配度与稳定性。签约创作者需要提交样片并通过内容审核，入驻后获得选题支持、拍摄场地协调与发布排期建议。我们注意到，真正带来口碑的往往不是最炫技的作品，而是那些在细节上足够诚实的内容：一次失败的尝试、一段保留原声的等待、一位工艺人对工具的手感描述。这些细节难以被批量复制，却构成了品牌最坚固的部分。</p>
+        <p>为了让社区保持活力，我们设置了专题策划、主题投票与创作挑战等参与机制。用户可以为自己喜欢的专题投票，也可以在评论区留下具体建议；被采纳的建议会在企业动态中公开致谢。我们同样重视社会责任：涉及个人肖像与生产场景的内容，均经过被拍摄方同意；涉及传统工艺的内容，会在片尾标注资料来源，避免误读。品质与口碑不是一句宣传语，而是每一支视频上线前都要重复确认的流程。</p>
+        <div class="pull">我们相信，国精一二产区的高清观看体验，最终指向的是“看得清、看得懂、愿意再来”。这三件事做好，品牌影响力会自然发生，而不是靠堆砌数字。</div>
+        <p>面向未来，官方网站将继续扩充专题库与创作者名录，完善检索与标签体系，推出更细分的榜单维度，例如“新人榜”与“口碑榜”，让更多认真做内容的人被看见。我们也会保持对画质与信息准确性的双重把关，坚持持续运营，让国精一二产区不仅是一个观看入口，更是一个值得信赖的长期社区。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M14 数据榜单 ================= -->
+  <section class="section" id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">数据榜单 · 官方发布</p>
+          <h2 id="rankTitle">国精一二产区热度榜 · 新人榜 · 口碑榜</h2>
+          <p class="lead">榜单按周更新，综合播放、互动与收藏计算，公开透明；点击切换查看不同维度的高清内容表现。</p>
+        </div>
+      </div>
+      <div class="rank-tabs" role="tablist" aria-label="榜单切换">
+        <button class="rank-tab active" type="button" role="tab" aria-selected="true" data-panel="hot">🔥 热度榜</button>
+        <button class="rank-tab" type="button" role="tab" aria-selected="false" data-panel="new">✨ 新人榜</button>
+        <button class="rank-tab" type="button" role="tab" aria-selected="false" data-panel="praise">💬 口碑榜</button>
+      </div>
+      <div class="rank-panel active" id="panel-hot">
+        <ul class="rank-list">
+          <li class="rank-item"><span class="num">01</span><div><h3>《雾中十二小时》高清完整版</h3><p>产地记录 · 林野</p></div><span class="val">86.4万播放</span></li>
+          <li class="rank-item"><span class="num">02</span><div><h3>精产一二三区工序拆解 9 个节点</h3><p>教程干货 · 陈砚</p></div><span class="val">58.2万播放</span></li>
+          <li class="rank-item"><span class="num">03</span><div><h3>在产地住满三十天</h3><p>日常记录 · 周叙</p></div><span class="val">41.7万播放</span></li>
+          <li class="rank-item"><span class="num">04</span><div><h3>访谈｜工艺人老许</h3><p>人物访谈 · 沈知白</p></div><span class="val">37.5万播放</span></li>
+          <li class="rank-item"><span class="num">05</span><div><h3>夜间采样 4K 低照度对比</h3><p>深度测评 · 陈砚</p></div><span class="val">29.1万播放</span></li>
+          <li class="rank-item"><span class="num">06</span><div><h3>策展人视角：把故事讲给更多人听</h3><p>行业观察 · 林野</p></div><span class="val">24.6万播放</span></li>
+        </ul>
+      </div>
+      <div class="rank-panel" id="panel-new">
+        <ul class="rank-list">
+          <li class="rank-item"><span class="num">01</span><div><h3>新人首作｜产地雨水声采样日记</h3><p>声音采集 · 顾南</p></div><span class="val">本周 +3.2万</span></li>
+          <li class="rank-item"><span class="num">02</span><div><h3>第一次用长焦记录工作台</h3><p>影像练习 · 唐宛</p></div><span class="val">本周 +2.7万</span></li>
+          <li class="rank-item"><span class="num">03</span><div><h3>我理解的精产一二三区</h3><p>随笔影像 · 江砚白</p></div><span class="val">本周 +2.1万</span></li>
+          <li class="rank-item"><span class="num">04</span><div><h3>三分钟讲清一个工序</h3><p>知识科普 · 白露</p></div><span class="val">本周 +1.8万</span></li>
+          <li class="rank-item"><span class="num">05</span><div><h3>周末去产地走一趟</h3><p>城市探索 · 游川</p></div><span class="val">本周 +1.4万</span></li>
+        </ul>
+      </div>
+      <div class="rank-panel" id="panel-praise">
+        <ul class="rank-list">
+          <li class="rank-item"><span class="num">01</span><div><h3>《雾中十二小时》</h3><p>口碑综合分 9.7 · 画质与叙事双高</p></div><span class="val">好评 96%</span></li>
+          <li class="rank-item"><span class="num">02</span><div><h3>工序拆解系列</h3><p>口碑综合分 9.5 · 信息密度高</p></div><span class="val">好评 94%</span></li>
+          <li class="rank-item"><span class="num">03</span><div><h3>工艺人老许访谈</h3><p>口碑综合分 9.4 · 真实动人</p></div><span class="val">好评 93%</span></li>
+          <li class="rank-item"><span class="num">04</span><div><h3>手机光影技巧</h3><p>口碑综合分 9.2 · 上手友好</p></div><span class="val">好评 91%</span></li>
+          <li class="rank-item"><span class="num">05</span><div><h3>夜间采样 4K</h3><p>口碑综合分 9.0 · 对比严谨</p></div><span class="val">好评 90%</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M4 专题企划 ================= -->
+  <section class="section" id="special" aria-labelledby="specialTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">专题企划 · 品牌内容</p>
+          <h2 id="specialTitle">正在更新的国精一二产区专题</h2>
+          <p class="lead">每个专题包含明确主题、更新状态与持续更新的内容条目，可作为长线观看入口，也是创作者投稿的方向参考。</p>
+        </div>
+      </div>
+      <div class="grid g-3">
+        <article class="card topic">
+          <span class="status">更新中 · 第 2 季</span>
+          <h3>高清四季：产地的时间刻度</h3>
+          <p style="color:var(--muted);font-size:.85rem">以春、夏、秋、冬为线索，记录同一处产地在不同光线与气候下的样貌，强调真实与陪伴。</p>
+          <ul>
+            <li>《雾中十二小时》完整版</li>
+            <li>《夏至光线：午后三点的车间》</li>
+            <li>《秋收前夜的声音采集》</li>
+          </ul>
+        </article>
+        <article class="card topic">
+          <span class="status">更新中 · 每周三</span>
+          <h3>工序可见：把专业讲清楚</h3>
+          <p style="color:var(--muted);font-size:.85rem">以教程与拆解为核心，把复杂工序切成可理解的节点，配对照表与常见误区，服务实用需求。</p>
+          <ul>
+            <li>精产一二三区 9 个关键节点</li>
+            <li>工具保养与日常维护</li>
+            <li>新手最容易忽略的 5 个细节</li>
+          </ul>
+        </article>
+        <article class="card topic">
+          <span class="status">策划中 · 开放投稿</span>
+          <h3>在地的人：创作者访谈录</h3>
+          <p style="color:var(--muted);font-size:.85rem">以人物访谈为主线，呈现工艺人、剪辑师、策展人的真实经验，构成品牌故事的情感支点。</p>
+          <ul>
+            <li>工艺人老许：四十年只做一件事</li>
+            <li>剪辑师的一天：从素材到成片</li>
+            <li>策展人如何挑选一支片子</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M5 作者矩阵 ================= -->
+  <section class="section" id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">创作者 · 作者矩阵</p>
+          <h2 id="authorsTitle">国精一二产区的创作者们</h2>
+          <p class="lead">他们来自记录、技术、访谈与影像教学等不同方向，共同构成本站的内容生态。点击可查看作者信息。</p>
+        </div>
+      </div>
+      <div class="grid g-2">
+        <article class="card author-card">
+          <div class="author-head">
+            <span class="avatar" style="background:linear-gradient(135deg,#c8f04a,#5fbf8a)">林</span>
+            <div><b>林野</b><span>产地记录 · 品牌叙事</span></div>
+          </div>
+          <p>擅长长镜头与环境声叙事，习惯在产地驻场拍摄，追求画面与时间的真实关系。作品节奏克制，注重现场细节与人物状态的保留，是国精一二产区焦点内容的主要创作者之一。</p>
+          <div class="author-stats"><span>作品 <b>86</b></span><span>粉丝 <b>12.4万</b></span><span>领域 <b>记录</b></span></div>
+          <div class="actions"><button class="btn-mini" type="button" data-open="authorModal" data-author="林野">作者信息</button><button class="btn-mini copy-btn" type="button">分享主页</button></div>
+        </article>
+        <article class="card author-card">
+          <div class="author-head">
+            <span class="avatar" style="background:linear-gradient(135deg,#ffb86b,#ff6b4a)">陈</span>
+            <div><b>陈砚</b><span>深度测评 · 技术解析</span></div>
+          </div>
+          <p>技术型创作者，擅长用对照实验讲清设备与工艺差异。测评结论明确、数据扎实，常在评论区补充测试条件，帮助用户在实际场景中做判断，口碑稳定。</p>
+          <div class="author-stats"><span>作品 <b>64</b></span><span>粉丝 <b>9.7万</b></span><span>领域 <b>测评</b></span></div>
+          <div class="actions"><button class="btn-mini" type="button" data-open="authorModal" data-author="陈砚">作者信息</button><button class="btn-mini copy-btn" type="button">分享主页</button></div>
+        </article>
+        <article class="card author-card">
+          <div class="author-head">
+            <span class="avatar" style="background:linear-gradient(135deg,#8fd3ff,#4a7dff)">周</span>
+            <div><b>周叙</b><span>日常记录 · 创作幕后</span></div>
+          </div>
+          <p>偏好生活化叙事，记录在产地生活的细碎日常。镜头稳定、文案朴素，善于从平凡场景里找到情绪落点，是社区中互动率较高的创作者。</p>
+          <div class="author-stats"><span>作品 <b>52</b></span><span>粉丝 <b>7.8万</b></span><span>领域 <b>日常</b></span></div>
+          <div class="actions"><button class="btn-mini" type="button" data-open="authorModal" data-author="周叙">作者信息</button><button class="btn-mini copy-btn" type="button">分享主页</button></div>
+        </article>
+        <article class="card author-card">
+          <div class="author-head">
+            <span class="avatar" style="background:linear-gradient(135deg,#e0b3ff,#a06bff)">沈</span>
+            <div><b>沈知白</b><span>人物访谈 · 文化观察</span></div>
+          </div>
+          <p>长期进行人物访谈与文化观察，提问克制、剪接干净，擅长让受访者自己讲故事。她的访谈作品常被转引，是品牌故事线的重要支撑。</p>
+          <div class="author-stats"><span>作品 <b>47</b></span><span>粉丝 <b>6.5万</b></span><span>领域 <b>访谈</b></span></div>
+          <div class="actions"><button class="btn-mini" type="button" data-open="authorModal" data-author="沈知白">作者信息</button><button class="btn-mini copy-btn" type="button">分享主页</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M8 用户评价 ================= -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">用户口碑 · 真实短评</p>
+          <h2 id="voicesTitle">他们这样评价国精一二产区官方网站</h2>
+          <p class="lead">以下为社区用户短评摘录，覆盖画质、内容、创作者与使用体验等不同维度，语气与长度各不相同。</p>
+        </div>
+      </div>
+      <div class="quote-grid">
+        <article class="quote-card">
+          <span class="stars">★★★★★</span>
+          <blockquote>高清观看体验很稳定，夜间那期 4K 我反复看了三遍，暗部细节保留得比我预期好很多，测评论据也很清楚。</blockquote>
+          <div class="q-user"><span class="avatar" style="background:linear-gradient(135deg,#c8f04a,#3fae8a);width:34px;height:34px;font-size:.8rem">顾</span><div><b>顾南</b><span>影像爱好者 · 观看 1 年</span></div></div>
+        </article>
+        <article class="quote-card">
+          <span class="stars">★★★★★</span>
+          <blockquote>我是被专题页留下的。工序拆解那期直接帮我理清了家里的老工具怎么保养，这种实用内容比空泛的漂亮片子有价值。</blockquote>
+          <div class="q-user"><span class="avatar" style="background:linear-gradient(135deg,#ffb86b,#ff6b4a);width:34px;height:34px;font-size:.8rem">唐</span><div><b>唐宛</b><span>手作爱好者</span></div></div>
+        </article>
+        <article class="quote-card">
+          <span class="stars">★★★★☆</span>
+          <blockquote>内容整体偏稳，不是那种夸张的爆款风格，但这恰好是我喜欢的。希望以后能多一点幕后的声音素材片段。</blockquote>
+          <div class="q-user"><span class="avatar" style="background:linear-gradient(135deg,#8fd3ff,#4a7dff);width:34px;height:34px;font-size:.8rem">江</span><div><b>江砚白</b><span>声音采集者</span></div></div>
+        </article>
+        <article class="quote-card">
+          <span class="stars">★★★★★</span>
+          <blockquote>投稿流程比想象中顺畅，反馈也很具体，不是模板回复。作为新人第一次被推荐到新人榜，确实有被鼓励到。</blockquote>
+          <div class="q-user"><span class="avatar" style="background:linear-gradient(135deg,#e0b3ff,#a06bff);width:34px;height:34px;font-size:.8rem">白</span><div><b>白露</b><span>新人创作者</span></div></div>
+        </article>
+        <article class="quote-card">
+          <span class="stars">★★★★☆</span>
+          <blockquote>访谈做得很好，问题不抢戏，受访者的语速和停顿都保留了。唯一小建议是希望页面上能直接筛选清晰度。</blockquote>
+          <div class="q-user"><span class="avatar" style="background:linear-gradient(135deg,#7bdfae,#2a9d8f);width:34px;height:34px;font-size:.8rem">游</span><div><b>游川</b><span>城市探索作者</span></div></div>
+        </article>
+        <article class="quote-card">
+          <span class="stars">★★★★★</span>
+          <blockquote>很喜欢品牌页的克制感，信息都在该在的位置。找专题、找作者、找榜单都比较直观，不会一进去就迷路。</blockquote>
+          <div class="q-user"><span class="avatar" style="background:linear-gradient(135deg,#ffd166,#ef9a3c);width:34px;height:34px;font-size:.8rem">苏</span><div><b>苏禾</b><span>摄影学习者</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M10 企业动态 + M11 合作 ================= -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">企业动态 · 持续运营</p>
+          <h2 id="newsTitle">国精一二产区官方动态与合作伙伴</h2>
+          <p class="lead">来自品牌方的更新与内容进度说明，以及共同参与内容生态建设的合作机构。</p>
+        </div>
+      </div>
+      <div class="grid g-2" style="align-items:start">
+        <div>
+          <div class="news-item"><time>2026.11.20</time><div><b>「高清四季」第二季开放专题投票</b><p>用户可在专题下为下一集选题投票，得票最高的方向将在 12 月进入拍摄排期。</p></div></div>
+          <div class="news-item"><time>2026.11.14</time><div><b>创作者扶持计划第一期名单公布</b><p>共 18 位创作者入选，获得拍摄场地协调与剪辑指导支持，作品将陆续上线。</p></div></div>
+          <div class="news-item"><time>2026.11.06</time><div><b>播放页清晰度标识上线</b><p>所有视频条目新增清晰度与时长信息，减少误点，提升高清观看的确定性。</p></div></div>
+          <div class="news-item"><time>2026.10.28</time><div><b>内容审核规范更新公告</b><p>补充肖像授权与资料来源标注要求，进一步保障被拍摄方权益与内容可信度。</p></div></div>
+        </div>
+        <div>
+          <p style="font-size:.88rem;color:var(--muted);margin-bottom:6px">合作品牌与机构（按合作时间排序），共同参与专题共创、场地支持与内容共建：</p>
+          <div class="partner-wall">
+            <span class="partner">山序影像实验室</span>
+            <span class="partner">原点记录工作室</span>
+            <span class="partner">十二小时声场</span>
+            <span class="partner">木与铁工艺社</span>
+            <span class="partner">区域文化观察站</span>
+            <span class="partner">光影公开课</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M12 FAQ ================= -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">常见问题 · 帮助</p>
+          <h2 id="faqTitle">国精一二产区高清观看与投稿 FAQ</h2>
+          <p class="lead">关于观看、投稿、版权与内容的常见疑问，点击问题展开查看回答。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>如何获得更好的国精一二产区高清观看体验？</summary>
+          <p>建议在稳定网络环境下播放，播放器会根据带宽自动选择清晰度。若需要固定画质，可在播放设置中手动选择 4K 或 1080P；网络波动时优先保证流畅播放，画面质量会自适应调整。</p>
+        </details>
+        <details>
+          <summary>投稿需要满足哪些基本要求？</summary>
+          <p>作品需为原创或已获得完整授权，画面稳定、声音清晰，建议 1080P 及以上分辨率。涉及人物出镜与生产场景的内容，需提供被拍摄方同意说明；传统工艺相关内容请在片尾标注资料来源。</p>
+        </details>
+        <details>
+          <summary>专题企划的更新频率是怎样的？</summary>
+          <p>「高清四季」按季更新，每月至少一支正片；「工序可见」每周三更新；「在地的人」按访谈排期更新。所有更新会同步到公告条与企业动态中，方便用户追踪。</p>
+        </details>
+        <details>
+          <summary>榜单是如何计算的？会不会有人为调整？</summary>
+          <p>热度榜综合播放量、互动量与收藏数据，按周计算；新人榜侧重新账号的成长速度；口碑榜依据用户评分与有效评论。数据口径公开，不接受付费排名，榜单结果会在页面注明更新周期。</p>
+        </details>
+        <details>
+          <summary>作品被收录后，版权归属如何界定？</summary>
+          <p>创作者保留作品著作权。平台获得非独家展示与推广授权，用于站内播放、专题推荐与品牌宣传；如需商业合作，会另行与创作者确认授权范围与收益分配，并签署书面说明。</p>
+        </details>
+        <details>
+          <summary>可以在站内直接联系创作者吗？</summary>
+          <p>目前支持在作者卡片中查看作者信息并复制主页链接分享，站内暂不提供私信。合作邀约可发送至官方联系渠道，由团队协助转达并跟进。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M13 投稿 / 分享 CTA ================= -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow">投稿入口 · 创意挑战</p>
+          <h2 id="joinTitle">把你的国精一二产区故事交给官方社区</h2>
+          <p>我们长期开放投稿：题材不限记录、教程、访谈或幕后，只要真实、清晰、有细节。入选作品将获得官方推荐位与专题展示机会，并进入季度口碑评选。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-primary" type="button" data-open="submitModal">提交作品</button>
+          <button class="btn btn-outline share-btn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= S8 页脚 ================= -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand-mark" href="#top" aria-label="返回国精一二产区官网顶部">
+          <span class="logo" aria-hidden="true">国</span>
+          <span><b>国精一二产区</b><small>Brand Video Portal</small></span>
+        </a>
+        <p>国精一二产区官方网站，企业级高清视频品牌门户与创作者社区。坚持原创正版、专业品质与持续运营，为每一位用户提供值得信赖的精品内容与真实陪伴。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">高清视频</a></li>
+          <li><a href="#special">专题企划</a></li>
+          <li><a href="#rank">数据榜单</a></li>
+          <li><a href="#authors">创作者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方渠道</h4>
+        <ul>
+          <li>合作邮箱：brand@guojing-portal.cn</li>
+          <li>投稿邮箱：create@guojing-portal.cn</li>
+          <li>内容审核：工作日 10:00–18:00</li>
+          <li>品牌合作：请注明机构与项目</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国精一二产区 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备2026011234号-2 · 内容由创作者授权发布，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= 交互控件 ================= -->
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast-zone" id="toastZone" aria-live="polite"></div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="commentTitle">参与评论</h3>
+    <p>写下你对国精一二产区内容的真实感受，优质评论有机会进入口碑榜展示。</p>
+    <div class="field"><label for="cName">昵称</label><input id="cName" type="text" placeholder="你的昵称"></div>
+    <div class="field"><label for="cText">评论内容</label><textarea id="cText" rows="4" placeholder="具体说说你看到了什么细节…"></textarea></div>
+    <button class="btn btn-primary" type="button" id="sendComment">发布评论</button>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>提交作品简介与联系方式，内容团队会在 3 个工作日内反馈初审意见。</p>
+    <div class="field"><label for="sName">作品标题</label><input id="sName" type="text" placeholder="例如：雾中十二小时"></div>
+    <div class="field"><label for="sContact">联系方式</label><input id="sContact" type="text" placeholder="邮箱或常用联系方式"></div>
+    <div class="field"><label for="sDesc">作品简介</label><textarea id="sDesc" rows="4" placeholder="请说明题材、时长、拍摄设备与授权情况"></textarea></div>
+    <button class="btn btn-primary" type="button" id="sendSubmit">提交作品</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p id="authorDesc">这里是作者简介与创作方向说明。</p>
+    <div class="actions">
+      <button class="btn-mini copy-btn" type="button">复制主页链接</button>
+      <button class="btn-mini" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享本页</h3>
+    <p>选择渠道分享国精一二产区官方网站，或复制链接发送给朋友。</p>
+    <div class="share-row">
+      <button type="button" data-share="微信">微信</button>
+      <button type="button" data-share="微博">微博</button>
+      <button type="button" data-share="QQ">QQ</button>
+    </div>
+    <button class="btn btn-primary copy-btn" type="button">复制链接</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastZone = document.getElementById('toastZone');
+  function toast(msg){
+    var el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    toastZone.appendChild(el);
+    setTimeout(function(){
+      el.style.transition = 'opacity .3s';
+      el.style.opacity = '0';
+      setTimeout(function(){ el.remove(); }, 320);
+    }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchFeedback.style.display = 'block';
+      searchFeedback.textContent = '请输入关键词，例如“雾中十二小时”“陈砚”或“工序”。';
+      return;
+    }
+    var pool = ['雾中十二小时','工序拆解','陈砚','林野','高清四季','夜间采样','工艺人老许','周叙','专题企划','口碑榜'];
+    var hit = pool.filter(function(k){ return k.indexOf(q) !== -1 || q.indexOf(k) !== -1; });
+    searchFeedback.style.display = 'block';
+    if(hit.length){
+      searchFeedback.textContent = '找到 ' + hit.length + ' 条相关结果：' + hit.join('、') + '。可在对应板块继续浏览。';
+    }else{
+      searchFeedback.textContent = '暂未匹配到“' + q + '”。建议尝试更短的关键词，或浏览专题企划与榜单。';
+    }
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){ searchFeedback.style.display = 'none'; }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var liked = likeBtn.classList.toggle('on');
+      var now = liked ? base + 1 : base;
+      likeBtn.innerHTML = (liked ? '♥ ' : '♡ ') + '点赞 ' + now.toLocaleString();
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var text = '国精一二产区官方网站 · 高清视频品牌门户';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制'); });
+    }else{
+      toast('当前浏览器不支持自动复制');
+    }
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.closest('.copy-btn')){ copyLink(); }
+  });
+
+  /* ---------- 弹窗系统 ---------- */
+  function openModal(id){
+    var el = document.getElementById(id);
+    if(el){ el.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  }
+  function closeModal(el){
+    el.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', function(e){
+    var op = e.target.closest('[data-open]');
+    if(op){
+      var id = op.getAttribute('data-open');
+      if(id === 'authorModal'){
+        var name = op.getAttribute('data-author') || '创作者';
+        document.getElementById('authorTitle').textContent = name + ' · 作者信息';
+        var map = {
+          '林野':'产地记录与品牌叙事方向创作者，擅长长镜头与环境声叙事，作品风格克制、细节真实。',
+          '陈砚':'深度测评与技术解析方向创作者，测评结论清晰，注重测试条件与数据说明。',
+          '周叙':'日常记录与创作幕后方向创作者，镜头稳定、文案朴素，从平凡场景中提炼情绪。',
+          '沈知白':'人物访谈与文化观察方向创作者，提问克制、剪接干净，让受访者自己讲故事。'
+        };
+        document.getElementById('authorDesc').textContent = map[name] || '国精一二产区签约创作者，持续产出原创高清内容。';
+      }
+      if(id === 'shareModal'){ /* 分享弹窗 */ }
+      openModal(id);
+      return;
+    }
+    if(e.target.closest('[data-close]')){ closeModal(e.target.closest('.modal-mask')); return; }
+    if(e.target.classList.contains('modal-mask')){ closeModal(e.target); return; }
+    if(e.target.closest('.share-btn')){ openModal('shareModal'); return; }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      var open = document.querySelector('.modal-mask.open');
+      if(open){ closeModal(open); }
+    }
+  });
+
+  var sendComment = document.getElementById('sendComment');
+  if(sendComment){
+    sendComment.addEventListener('click', function(){
+      var name = document.getElementById('cName').value.trim();
+      var text = document.getElementById('cText').value.trim();
+      if(!text){ toast('请先填写评论内容'); return; }
+      toast('评论已提交' + (name ? '，' + name : '') + '，感谢参与');
+      document.getElementById('cText').value = '';
+      closeModal(document.getElementById('commentModal'));
+    });
+  }
+
+  var sendSubmit = document.getElementById('sendSubmit');
+  if(sendSubmit){
+    sendSubmit.addEventListener('click', function(){
+      var title = document.getElementById('sName').value.trim();
+      var contact = document.getElementById('sContact').value.trim();
+      if(!title || !contact){ toast('请填写作品标题与联系方式'); return; }
+      toast('投稿已记录，团队将在 3 个工作日内反馈');
+      document.getElementById('sName').value = '';
+      document.getElementById('sContact').value = '';
+      document.getElementById('sDesc').value = '';
+      closeModal(document.getElementById('submitModal'));
+    });
+  }
+
+  document.addEventListener('click', function(e){
+    var s = e.target.closest('[data-share]');
+    if(s){ toast('已呼起' + s.getAttribute('data-share') + '分享面板'); }
+  });
+
+  /* ---------- 榜单切换 ---------- */
+  var rankTabs = document.querySelectorAll('.rank-tab');
+  rankTabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      rankTabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      document.querySelectorAll('.rank-panel').forEach(function(p){ p.classList.remove('active'); });
+      var panel = document.getElementById('panel-' + tab.getAttribute('data-panel'));
+      if(panel){ panel.classList.add('active'); }
+    });
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var start = null, dur = 1300;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString();
+      if(p < 1){ requestAnimationFrame(step); }
+    }
+    requestAnimationFrame(step);
+  }
+  var counted = false;
+  function checkCount(){
+    if(counted) return;
+    var stats = document.querySelector('.stats');
+    if(!stats) return;
+    var rect = stats.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 60){
+      counted = true;
+      document.querySelectorAll('[data-count]').forEach(animateCount);
+    }
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    checkCount();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  onScroll();
+
+  /* ---------- 锚点偏移已由 CSS scroll-padding-top 处理 ---------- */
+})();
+</script>
+</body>
+  </html>
